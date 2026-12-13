@@ -212,7 +212,7 @@ class VarbaseAdminHooks {
     $route_parameters = [
       'entity' => $entity->id(),
       'langcode' => $content_lock_service->isTranslationLockEnabled($entity_type) ?
-      $entity->language()->getId() : LanguageInterface::LANGCODE_NOT_SPECIFIED,
+        $entity->language()->getId() : LanguageInterface::LANGCODE_NOT_SPECIFIED,
       'form_op' => '*',
     ];
 
