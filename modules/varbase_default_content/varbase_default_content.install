@@ -75,5 +75,5 @@ function varbase_default_content_install() {
   \Drupal::service('router.builder')->rebuild();
 
   // Resets all static caches.
-  drupal_static_reset();
+  \Drupal::service('cache.memory')->deleteAll();
 }
