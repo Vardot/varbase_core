@@ -1,0 +1,14 @@
+parameters:
+	ignoreErrors:
+		# Keep until drupal/email_registration 2.0.0-rc10 is the minimum: it is the
+		# first release with UsernameCleaner::makeUnique().
+		-
+			message: '''
+				#^Call to deprecated function email_registration_unique_username\(\)\:
+				in email_registration\:2\.0\.0 and is removed from
+				  email_registration\:3\.0\.0\. Use
+				  \\Drupal\\email_registration\\UsernameCleaner\:\:makeUnique\(\) instead\.$#
+			'''
+			identifier: function.deprecated
+			count: 1
+			path: src/Hook/VarbaseCoreHooks.php
