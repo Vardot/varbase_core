@@ -97,19 +97,19 @@ config:
           site_admin: site_admin
           administrator: "0"
     config_perms.custom_perms_entity.administer_account_settings:
-      simpleConfigUpdate:
+      setProperties:
         label: "Administer account settings"
         route: entity.user.admin_form
     config_perms.custom_perms_entity.administer_date_time:
-      simpleConfigUpdate:
+      setProperties:
         label: "Administer date-time"
         route: entity.date_format.collection
     config_perms.custom_perms_entity.administer_error_logs:
-      simpleConfigUpdate:
+      setProperties:
         label: "Administer error logs"
         route: dblog.overview
     config_perms.custom_perms_entity.administer_file_system:
-      simpleConfigUpdate:
+      setProperties:
         label: "Administer file system"
         route: system.file_system_settings
     user.role.authenticated:

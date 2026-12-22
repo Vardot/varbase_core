@@ -27,7 +27,7 @@ config:
           bootstrap: true
           spam: true
     webform.webform.contact:
-      simpleConfigUpdate:
+      setProperties:
         archive: true
     user.role.site_admin:
       grantPermissions:
