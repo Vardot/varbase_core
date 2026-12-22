@@ -8,6 +8,7 @@
 use Drupal\Core\Config\InstallStorage;
 use Drupal\Core\Recipe\Recipe;
 use Drupal\Core\Recipe\RecipeRunner;
+use Drupal\user\Entity\Role;
 use Drupal\user\Entity\User;
 use Drupal\user\RoleInterface;
 use Vardot\Entity\EntityDefinitionUpdateManager;
@@ -40,7 +41,9 @@ function varbase_admin_install() {
   \Drupal::configFactory()->getEditable('user.settings')->set('register', UserInterface::REGISTER_ADMINISTRATORS_ONLY)->save(TRUE);
 
   // Allow authenticated users to use shortcuts.
-  user_role_grant_permissions(RoleInterface::AUTHENTICATED_ID, ['access shortcuts']);
+  if ($authenticated = Role::load(RoleInterface::AUTHENTICATED_ID)) {
+    $authenticated->grantPermission('access shortcuts')->save();
+  }
 
   // Populate the default shortcut set.
   varbase_admin__add_default_shortcuts();
@@ -65,4 +68,11 @@ function varbase_admin_install() {
   // Grant role permissions via the default recipe.
   $default_recipe = Recipe::createFromDirectory(__DIR__ . '/recipes/default');
   RecipeRunner::processRecipe($default_recipe);
+}
+
+/**
+ * Implements hook_update_last_removed().
+ */
+function varbase_admin_update_last_removed() {
+  return 8602;
 }

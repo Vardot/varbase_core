@@ -1,4 +1,0 @@
-services:
-  Drupal\varbase_update_helper\Hook\VarbaseUpdateHelperHooks:
-    class: Drupal\varbase_update_helper\Hook\VarbaseUpdateHelperHooks
-    autowire: true

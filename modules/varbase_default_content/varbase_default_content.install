@@ -89,6 +89,6 @@ function varbase_default_content_install() {
   // to be based on up to date information.
   \Drupal::service('router.builder')->rebuild();
 
-  // Resets all static caches.
-  drupal_static_reset();
+  // Resets the memory cache.
+  \Drupal::cache('memory')->deleteAll();
 }

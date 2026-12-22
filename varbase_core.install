@@ -10,9 +10,8 @@ use Drupal\Core\Recipe\RecipeRunner;
 use Vardot\Entity\EntityDefinitionUpdateManager;
 use Vardot\Installer\ModuleInstallerFactory;
 
-// Include all helpers and updates.
+// Include all helpers.
 include_once __DIR__ . '/includes/helpers.inc';
-include_once __DIR__ . '/includes/updates.inc';
 
 /**
  * Implements hook_install().
@@ -37,4 +36,14 @@ function varbase_core_install() {
   // Grant role permissions via the default recipe.
   $default_recipe = Recipe::createFromDirectory(__DIR__ . '/recipes/default');
   RecipeRunner::processRecipe($default_recipe);
+}
+
+/**
+ * Implements hook_update_last_removed().
+ *
+ * Sites come from Varbase Core 9.2.x, where update 90012 uninstalls
+ * Update Helper.
+ */
+function varbase_core_update_last_removed() {
+  return 90012;
 }

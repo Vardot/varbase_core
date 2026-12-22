@@ -6,21 +6,6 @@
  */
 
 /**
- * Enable Length Indicator module.
- */
-function varbase_admin_update_8602() {
-
-  /** @var \Drupal\update_helper\Updater $updateHelper */
-  $updateHelper = \Drupal::service('update_helper.updater');
-
-  // Execute configuration update definitions with logging of success.
-  $updateHelper->executeUpdate('varbase_core', 'varbase_admin_update_8602');
-
-  // Output logged messages to related channel of update execution.
-  return $updateHelper->logger()->output();
-}
-
-/**
  * Enable Admin Toolbar Links Access Filter module.
  */
 function varbase_admin_update_8603() {

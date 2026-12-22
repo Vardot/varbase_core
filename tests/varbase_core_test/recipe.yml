@@ -4,6 +4,7 @@ type: 'Testing'
 install:
   - node
   - text
+  - text_with_summary
   - field
   - varbase_core
   - varbase_page

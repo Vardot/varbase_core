@@ -9,6 +9,7 @@ use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\Render\BubbleableMetadata;
 use Drupal\Core\StringTranslation\StringTranslationTrait;
 use Drupal\Core\Theme\ThemeManagerInterface;
+use Drupal\email_registration\UsernameCleaner;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Drupal\user\UserInterface;
 use Vardot\Entity\EntityDefinitionUpdateManager;
@@ -16,11 +17,6 @@ use Vardot\Installer\ModuleInstallerFactory;
 
 /**
  * Object-oriented hook implementations for Varbase Core.
- *
- * Drupal 11 replaces procedural hooks with methods that carry the #[Hook]
- * attribute (https://www.drupal.org/node/3442349). The real logic lives here
- * and uses dependency injection; the procedural functions in varbase_core.module
- * are kept only as #[LegacyHook] shims delegating to this service.
  */
 class VarbaseCoreHooks {
 
@@ -148,7 +144,9 @@ class VarbaseCoreHooks {
     $custom_account_name = $account->getAccountName();
 
     if ($allow_custom_account_name && $custom_account_name != '') {
-      $accountName = email_registration_unique_username($custom_account_name, (int) $account->id());
+      $accountName = $this->classResolver
+        ->getInstanceFromDefinition(UsernameCleaner::class)
+        ->makeUnique((string) $custom_account_name, (int) $account->id());
     }
   }
 

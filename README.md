@@ -5,6 +5,8 @@
 # Varbase Core
 ---
 
+> **9.3.x is the Drupal 12 line** (`9.3.x-dev`, no release yet). It supports Drupal 12 only. Drupal 11 sites update to 9.2.x first, upgrade to Drupal 12, then move to 9.3.x.
+
 This is the Core [Varbase](https://www.drupal.org/project/varbase) Feature.
 
 Provides core components required by other features.

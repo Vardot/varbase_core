@@ -45,3 +45,10 @@ function varbase_security_install() {
   $default_recipe = Recipe::createFromDirectory(__DIR__ . '/recipes/default');
   RecipeRunner::processRecipe($default_recipe);
 }
+
+/**
+ * Implements hook_update_last_removed().
+ */
+function varbase_security_update_last_removed() {
+  return 90004;
+}
