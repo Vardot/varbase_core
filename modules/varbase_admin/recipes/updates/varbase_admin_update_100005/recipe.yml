@@ -11,19 +11,19 @@ config:
       - responsive_preview.device.pixel_7
   actions:
     responsive_preview.device.galaxy_s9:
-      simple_config_update:
+      simpleConfigUpdate:
         status: 0
     responsive_preview.device.galaxy_tab_s4:
-      simple_config_update:
+      simpleConfigUpdate:
         status: 0
     responsive_preview.device.iphone_xs_max:
-      simple_config_update:
+      simpleConfigUpdate:
         status: 0
     responsive_preview.device.iphone_xs:
-      simple_config_update:
+      simpleConfigUpdate:
         status: 0
     responsive_preview.device.ipad_pro:
-      simple_config_update:
+      simpleConfigUpdate:
         status: 0
         orientation: landscape
         dimensions:

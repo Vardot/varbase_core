@@ -4,10 +4,10 @@ type: update
 config:
   actions:
     system.theme:
-      simple_config_update:
+      simpleConfigUpdate:
         admin: gin
     gin.settings:
-      simple_config_update:
+      simpleConfigUpdate:
         logo:
           path: themes/contrib/vartheme_claro/images/varbase-medium-logo-emblem-color.png
           use_default: false

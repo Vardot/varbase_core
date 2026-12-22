@@ -20,14 +20,14 @@ config:
       - webform.webform.business_contact
   actions:
     webform.settings:
-      simple_config_update:
+      simpleConfigUpdate:
         requirements:
           cdn: false
           clientside_validation: true
           bootstrap: true
           spam: true
     webform.webform.contact:
-      simple_config_update:
+      simpleConfigUpdate:
         archive: true
     user.role.site_admin:
       grantPermissions:

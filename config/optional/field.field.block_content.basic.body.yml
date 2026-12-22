@@ -5,7 +5,7 @@ dependencies:
     - block_content.type.basic
     - field.storage.block_content.body
   module:
-    - text
+    - text_with_summary
 id: block_content.basic.body
 field_name: body
 entity_type: block_content

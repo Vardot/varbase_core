@@ -1,6 +1,8 @@
 # Varbase Core
 ---
 
+> **10.2.x is the Drupal 12 line** (`10.2.x-dev`, no release yet). It supports Drupal 12 only. Drupal 11 sites update to 10.1.x first, upgrade to Drupal 12, then move to 10.2.x.
+
 This is the Core [Varbase](https://www.drupal.org/project/varbase) Feature.
 
 Provides core components required by other features.

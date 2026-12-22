@@ -2,11 +2,11 @@ name: Varbase Admin
 description: Manage administration configurations.
 type: module
 package: Varbase
-core_version_requirement: ^11.4 || ^12
+core_version_requirement: ^12
 dependencies:
   - varbase_core:varbase_core
-  - drupal:shortcut
-  - drupal:toolbar
+  - shortcut:shortcut
+  - toolbar:toolbar
   - config_perms:config_perms
   - userprotect:userprotect
   - roleassign:roleassign

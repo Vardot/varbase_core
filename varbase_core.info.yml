@@ -1,7 +1,7 @@
 name: Varbase Core
 description: Provides core components required by other features.
 type: module
-core_version_requirement: ^11.4 || ^12
+core_version_requirement: ^12
 package: Varbase
 configure: varbase_core.settings_index
 dependencies:
@@ -9,6 +9,7 @@ dependencies:
   - drupal:node
   - drupal:taxonomy
   - drupal:text
+  - text_with_summary:text_with_summary
   - drupal:views
   - drupal:field
   - drupal:block

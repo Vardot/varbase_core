@@ -165,7 +165,7 @@ final class HttpRequest extends ConfigurableActionBase {
   /**
    * {@inheritdoc}
    */
-  public function execute(): void {
+  public function execute(?object $object = NULL): void {
     $method = strtolower((string) $this->configuration['method']);
     if (!in_array($method, self::METHODS, TRUE)) {
       $this->logger->error('HTTP request: unsupported method @method.', ['@method' => $method]);

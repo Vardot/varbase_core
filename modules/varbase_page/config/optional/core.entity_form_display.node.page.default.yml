@@ -12,7 +12,7 @@ dependencies:
     - maxlength
     - metatag
     - path
-    - text
+    - text_with_summary
     - yoast_seo
 id: node.page.default
 targetEntityType: node
