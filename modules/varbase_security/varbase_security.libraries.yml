@@ -1,3 +1,7 @@
 password-suggestions:
   js:
     js/varbase-security.password-suggestions.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupal.user
