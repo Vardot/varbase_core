@@ -1,4 +1,4 @@
-content_root: ''
+content_root: 'main, div[role="main"]'
 assertiveness: smart
 no_load: ''
 ignore_all_if_absent: ''
